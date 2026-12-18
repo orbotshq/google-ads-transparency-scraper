@@ -1,0 +1,79 @@
+domain,type,has_ads,ad_count_min,ad_count_max,advertiser_name,checked_on
+allbirds.com,Ecommerce,yes,600,700,Allbirds Inc,2026-12-18
+skims.com,Ecommerce,yes,2000,3000,Skims Body Inc,2026-12-18
+aloyoga.com,Ecommerce,yes,2000,3000,"COLOR IMAGE APPAREL, INC.",2026-12-18
+stanley1913.com,Ecommerce,yes,1000,2000,"PACIFIC MARKET INTERNATIONAL, LLC",2026-12-18
+tartecosmetics.com,Ecommerce,yes,1000,2000,"Tarte, Inc.",2026-12-18
+wearfigs.com,Ecommerce,yes,1000,2000,"FIGS, Inc.",2026-12-18
+warbyparker.com,Ecommerce,yes,3000,4000,Warby Parker Inc.,2026-12-18
+brooklinen.com,Ecommerce,yes,3000,4000,"Brooklinen, Inc.",2026-12-18
+glossier.com,Ecommerce,yes,700,800,Glossier Inc.,2026-12-18
+bombas.com,Ecommerce,yes,2000,3000,Bombas LLC,2026-12-18
+awaytravel.com,Ecommerce,yes,1000,2000,"JRSK, Inc.",2026-12-18
+chewy.com,Ecommerce,yes,6000,7000,"Chewy, Inc.",2026-12-18
+rothys.com,Ecommerce,yes,300,400,Rothy's Inc.,2026-12-18
+purple.com,Ecommerce,yes,1000,2000,"Purple Innovation, LLC.",2026-12-18
+gusto.com,B2B SaaS,yes,900,1000,"GUSTO CALIFORNIA, INC.",2026-12-18
+rippling.com,B2B SaaS,yes,2000,3000,"People Center, Inc.",2026-12-18
+freshworks.com,B2B SaaS,yes,1000,2000,Freshworks Inc.,2026-12-18
+servicetitan.com,B2B SaaS,yes,1000,2000,SERVICETITAN INC,2026-12-18
+procore.com,B2B SaaS,yes,100,200,"PROCORE TECHNOLOGIES, INC",2026-12-18
+toasttab.com,B2B SaaS,yes,3000,4000,"Toast, Inc.",2026-12-18
+gong.io,B2B SaaS,yes,400,500,Gong.io Inc,2026-12-18
+asana.com,B2B SaaS,yes,1000,2000,"Asana, Inc.",2026-12-18
+docusign.com,B2B SaaS,yes,500,600,"DocuSign, Inc",2026-12-18
+smartsheet.com,B2B SaaS,yes,100,200,Smartsheet Inc.,2026-12-18
+zendesk.com,B2B SaaS,yes,1000,2000,"Zendesk, Inc.",2026-12-18
+airtable.com,B2B SaaS,yes,700,800,FORMAGRID INC,2026-12-18
+dropbox.com,B2B SaaS,yes,1000,2000,"DROPBOX, INC.",2026-12-18
+aspendental.com,Dental and clinic chains,yes,4000,5000,"Aspen Dental Management, Inc.",2026-12-18
+westerndental.com,Dental and clinic chains,yes,800,900,"Western Dental Services, Inc.",2026-12-18
+brightnow.com,Dental and clinic chains,yes,2000,3000,Smile Brands Group Inc.,2026-12-18
+coastdental.com,Dental and clinic chains,yes,200,300,"Coast Dental Services, LLC",2026-12-18
+onemedical.com,Dental and clinic chains,yes,100,200,,2026-12-18
+carbonhealth.com,Dental and clinic chains,yes,1000,2000,"Carbon Health Technologies, Inc.",2026-12-18
+idealimage.com,Dental and clinic chains,yes,200,300,Ideal Image Development Corp.,2026-12-18
+laseraway.com,Dental and clinic chains,yes,10,10,"LaserAway, LLC",2026-12-18
+citymd.com,Dental and clinic chains,yes,1000,2000,Village Practice Management Company LLC,2026-12-18
+talkspace.com,Dental and clinic chains,yes,400,500,Groop Internet Platform Inc.,2026-12-18
+forhims.com,Dental and clinic chains,no,,,,2026-12-18
+ro.co,Dental and clinic chains,yes,29,29,Roman Health Ventures Inc.,2026-12-18
+rotorooter.com,Home services,yes,6000,7000,Roto-Rooter Services Company,2026-12-18
+ars.com,Home services,yes,1000,2000,American Residential Services L.L.C.,2026-12-18
+leaffilter.com,Home services,yes,2000,3000,"LeafFilter North, LLC",2026-12-18
+orkin.com,Home services,yes,300,400,"Rollins, Inc.",2026-12-18
+terminix.com,Home services,yes,10000,20000,"Rentokil North America, Inc",2026-12-18
+frontdoor.com,Home services,yes,35,35,frontdoor,2026-12-18
+westshorehome.com,Home services,yes,400,500,"West Shore Home, LLC",2026-12-18
+sunrun.com,Home services,yes,3000,4000,SunRun Inc,2026-12-18
+vivint.com,Home services,yes,1000,2000,"Vivint, inc",2026-12-18
+trugreen.com,Home services,yes,1000,2000,TruGreen Limited Partnership,2026-12-18
+aptivepestcontrol.com,Home services,yes,600,700,Aptive Environmental LLC,2026-12-18
+homeserve.com,Home services,yes,2000,3000,HomeServe USA,2026-12-18
+adt.com,Home services,yes,5000,6000,,2026-12-18
+lemonade.com,Insurance and finance,yes,5000,6000,Lemonade INC,2026-12-18
+joinroot.com,Insurance and finance,yes,2000,3000,"Root, Inc.",2026-12-18
+hippo.com,Insurance and finance,yes,400,500,"Hippo Analytics, Inc.",2026-12-18
+policygenius.com,Insurance and finance,yes,300,400,"Policygenius, Inc.",2026-12-18
+thezebra.com,Insurance and finance,yes,1000,2000,"Insurance Zebra, Inc.",2026-12-18
+sofi.com,Insurance and finance,yes,8000,9000,"Social Finance, Inc.",2026-12-18
+chime.com,Insurance and finance,yes,2000,3000,"CHIME FINANCIAL, INC.",2026-12-18
+rocketmortgage.com,Insurance and finance,yes,1000,2000,Rocket Mortgage LLC,2026-12-18
+nerdwallet.com,Insurance and finance,yes,6000,7000,"NerdWallet, Inc.",2026-12-18
+creditkarma.com,Insurance and finance,yes,3000,4000,Intuit Inc,2026-12-18
+betterment.com,Insurance and finance,yes,2000,3000,,2026-12-18
+wealthfront.com,Insurance and finance,yes,1000,2000,Wealthfront Corporation,2026-12-18
+robinhood.com,Insurance and finance,yes,300,400,"Robinhood Markets, Inc",2026-12-18
+ally.com,Insurance and finance,yes,100,200,Ally Financial Inc.,2026-12-18
+apartmentlist.com,Real estate,yes,3000,4000,"Apartment List, Inc.",2026-12-18
+redfin.com,Real estate,yes,8000,9000,Redfin Corporation,2026-12-18
+opendoor.com,Real estate,yes,600,700,Opendoor Labs Inc.,2026-12-18
+offerpad.com,Real estate,yes,700,800,"OfferPad, LLC",2026-12-18
+homes.com,Real estate,yes,100000,200000,"CoStar Realty Information, Inc.",2026-12-18
+apartments.com,Real estate,yes,30000,40000,"CoStar Realty Information, Inc.",2026-12-18
+rent.com,Real estate,yes,200,300,RentPath LLC,2026-12-18
+zumper.com,Real estate,yes,500,600,"Zumper, Inc",2026-12-18
+invitationhomes.com,Real estate,yes,1000,2000,Invitation Homes Inc,2026-12-18
+amh.com,Real estate,yes,600,700,"American Homes 4 Rent, LP.",2026-12-18
+greystar.com,Real estate,yes,45,45,"Greystar Management Services, LLC",2026-12-18
+avaloncommunities.com,Real estate,yes,2000,3000,"AvalonBay Communities, Inc.",2026-12-18

@@ -59,6 +59,8 @@ Add `"onlyNew": true` for schedules, `"includeDetails": true` for per-country da
 `"outputMode": "advertisers"` to screen a list of domains. Full input options, examples and
 pricing are on the Actor page.
 
+A sample of 78 well known US companies checked for Google Ads on 2026-12-18 is in [samples/](samples/), and the guide on how to check a list is at https://orbotshq.github.io/check-if-a-company-runs-google-ads.html.
+
 ## Pricing (pay-per-event)
 
 A small start fee per run (charged only when at least one row is delivered) plus a
